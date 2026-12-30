@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Terminal Window Container -->
+    <path
+        android:fillColor="#1E293B"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1.8"
+        android:pathData="M27,24 h54 a7,7 0 0 1 7,7 v46 a7,7 0 0 1 -7,7 h-54 a7,7 0 0 1 -7,-7 v-46 a7,7 0 0 1 7,-7 z" />
+    <!-- Header separator -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#334155"
+        android:strokeWidth="1.2"
+        android:pathData="M20,38 L88,38" />
+    <!-- Window buttons -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M27,31 a2.5,2.5 0 1 0 5,0 a2.5,2.5 0 1 0 -5,0" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M35,31 a2.5,2.5 0 1 0 5,0 a2.5,2.5 0 1 0 -5,0" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M43,31 a2.5,2.5 0 1 0 5,0 a2.5,2.5 0 1 0 -5,0" />
+    <!-- Root hash symbol # in Cyan -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M73,28 L71,34 M78,28 L76,34 M69,30 L80,30 M68,32 L79,32" />
+    <!-- Terminal Prompt Chevron > in Emerald/Neon Green -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#10B981"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M31,48 L42,56 L31,64" />
+    <!-- Command Cursor _ in Cyan -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M49,64 L65,64" />
+</vector>

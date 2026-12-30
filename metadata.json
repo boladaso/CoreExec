@@ -1,0 +1,6 @@
+{
+  "name": "CoreExec",
+  "description": "Root and standard shell script manager with boot automation and real-time execution logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
