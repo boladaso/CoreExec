@@ -133,16 +133,6 @@ app/src/main/
 
 ---
 
-## Como Compilar
-
-```bash
-# 1. Clone o repositório
-git clone https://github.com/<seu-usuario>/<seu-repositorio>.git
-cd <seu-repositorio>
-
-# 2. Gere o APK de debug via Gradle
-./gradlew assembleDebug
-```
 
 O APK será gerado em `app/build/outputs/apk/debug/app-debug.apk`.
 Você também pode abrir o projeto diretamente no **Android Studio** (JDK 11+ e SDK 36 configurados).
